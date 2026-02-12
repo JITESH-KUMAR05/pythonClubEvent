@@ -1,0 +1,6 @@
+# for jupyter notebook
+ipykernel
+jupyter
+# for numpy
+numpy
+pandas
